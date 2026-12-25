@@ -1,8 +1,9 @@
-# Data availability statement / 数据可用性声明（草案）
+# Data availability statement / 数据可用性声明
 
-状态：**草案（DRAFT_FOR_SUBMISSION）**；§3 第 1、3 项已于 2026-12-25 确认，
-第 2 项中公共仓库地址已于 2026-12-26 回填，Zenodo 存档 DOI 仍待生成。
-存档 DOI 完成前本声明仍为模板。
+状态：**§3 三项已确认（RIGHTS_AND_IDENTIFIERS_CONFIRMED）**；第 1、3 项于
+2026-12-25 确认，第 2 项的公共仓库地址与 Zenodo 存档 DOI 于 2026-12-26 补齐。
+本声明可用于投稿系统的数据可用性栏；这不改变任何研究结论的证据等级，
+也不替代 `citation.py` 中保守保留的 D8 项。
 
 ## 1. 最小数据集
 
@@ -39,12 +40,15 @@ PLOS 编辑与出版规定明确："结论完全来自对专有数据的分析�
    需改为公开仓库链接 + 权利说明，或替换为作者自行构造的等价公共夹具。
    **已确认（2026-12-25，作者）：允许随 MIT 许可公开发布。**
 2. 公共代码仓库地址与存档 DOI（GitHub + Zenodo/figshare），见 `CODE_METADATA.md` C2。
-   **部分完成（2026-12-26）：仓库地址已回填 `https://github.com/yangyu8891/aadp-tool`，
-   `private=false`、可无需注册访问；Zenodo 存档 DOI 尚未生成（V5 `NOT_PROVIDED`）。**
+   **已完成（2026-12-26）：仓库地址 `https://github.com/yangyu8891/aadp-tool`，
+   `private=false`、可无需注册访问；Zenodo 归档 record `25635437` 已发布，
+   concept DOI `10.5281/zenodo.25635436`、version DOI `10.5281/zenodo.25635437`
+   （V5 `PROVIDED`）。**
 3. 真实作者、通讯地址与 ORCID（见 `CITATION.cff` 与 `CONTRIBUTING.md`）。
    **已提供：姓名、单位、ORCID、通讯邮箱（C8 已填实）。**
 
-在该确认完成前，本声明只能作为模板，**不得**在投稿系统中勾选"数据完全可用"。
+三项已确认后，本声明可用于投稿系统的数据可用性栏；这不改变任何研究结论的
+证据等级，也不替代 `citation.py` 中保守保留的 D8 项。
 
 ## 4. 复现声明
 

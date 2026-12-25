@@ -1,5 +1,7 @@
 # 基础设施方法论工具（AADP Tool 0.5.0）
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25635436.svg)](https://doi.org/10.5281/zenodo.25635436)
+
 > 0.5.0 是**引用锚点升级**（工具包版本），不是 AADP 规约版本升级，不翻转 `L4.claimed`，不改变任何门控的实质状态，不宣称外部采纳、被引次数或研究影响，也不编造作者/ORCID/仓库/DOI。0.1.0–0.4.0 清单归档在研究工作区的 `results/manifest_0.1.0.json` 等（公开仓库不含该目录），早期引用仍可核对。本版新增 `cite`：把"如何被正经引用、如何获得认可"做成可查询判定（详见 §10），并同步修正 `CITATION.cff` / `codemeta.json` 的版本漂移；**判定能力与证据状态不变**。
 
 一个**自包含、离线可用、零第三方依赖**的判定与治理工具。它把"聚合审计"研究里的判定规约、拒绝机制、准入门控、α 控制、升级策略、成本台账接口与宣称检查收拢成单一入口，让任何人拿到目录就能跑、能复核、能复用。
@@ -125,12 +127,12 @@ aadp_tool/
 | 文件 | 用途 | 状态 |
 |---|---|---|
 | `LICENSE` / `pyproject.toml` | MIT 许可与标准打包/安装元数据 | 已就绪；版权持有人已由作者确认为个人 |
-| `CITATION.cff` / `codemeta.json` | 引用与软件元数据 | 已就绪；真实作者、单位、ORCID、通讯邮箱、仓库地址已填，Zenodo 存档 DOI 待回填 |
+| `CITATION.cff` / `codemeta.json` | 引用与软件元数据 | 已就绪；真实作者、单位、ORCID、通讯邮箱、仓库地址与 Zenodo concept DOI `10.5281/zenodo.25635436` 已填 |
 | `CONTRIBUTING.md` | 贡献路径、不可变更边界、本地验收 | 作者身份与维护邮箱已登记 |
 | `.github/workflows/ci.yml` | 3 个 Python 版本跑 `verify` + 命令冒烟 + 套件 | 已生效（runner 固定 `ubuntu-24.04`，覆盖 3.11/3.12/3.13） |
 | `AI_USAGE_DISCLOSURE.md` | JOSS 2026 要求的 AI 使用披露 | 已披露；模型版本号需按实际记录补全 |
-| `DATA_AVAILABILITY.md` | 最小数据集、来源口径、权利边界 | 草案；夹具再分发权利待确认 |
-| `CODE_METADATA.md` | SoftwareX OSP C1–C8 元数据表 | C1/C3/C4/C5/C6 可填实，C2/C7/C8 `PENDING` |
+| `DATA_AVAILABILITY.md` | 最小数据集、来源口径、权利边界 | §3 三项已确认；`citation.py` 仍保守保留 D8 项 |
+| `CODE_METADATA.md` | SoftwareX OSP C1–C8 元数据表 | C1–C8 均已填实；SoftwareX `Licence.txt` 别名待补 |
 | `paper.md` | OSP 五段 / JOSS 论文骨架 | `TEMPLATE_SKELETON`，**不可投稿** |
 
 这些只解决**形式门槛**，不提供开发历史、外部使用或增量效用证据。JOSS 2026 的

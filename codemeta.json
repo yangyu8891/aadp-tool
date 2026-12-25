@@ -16,6 +16,12 @@
   ],
   "softwareRequirements": [],
   "codeRepository": "https://github.com/yangyu8891/aadp-tool",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "https://registry.identifiers.org/registry/doi",
+    "value": "doi:10.5281/zenodo.25635436",
+    "url": "https://doi.org/10.5281/zenodo.25635436"
+  },
   "dateCreated": "2026-12-25",
   "author": [
     {

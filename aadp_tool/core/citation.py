@@ -109,8 +109,9 @@ def report(anchor=None):
 def citation_format(anchor=None):
     """Suggest a citation string WITHOUT fabricating identifiers.
 
-    Authorship and the public repository URL are real values in CITATION.cff;
-    the archived DOI is still absent, so the result is unusable as-is.
+    Authorship, the public repository URL and the archived concept DOI are real
+    values read from CITATION.cff. The D8 conservative item is not derivable
+    from CITATION.cff, so the template is never marked usable as-is.
     """
     d = load()
     c = cff_top_level()
@@ -137,6 +138,9 @@ def citation_format(anchor=None):
         'fixture redistribution rights confirmation (D8) - recorded in '
         'ADOPTION_CLOCK.md V7, not derivable from CITATION.cff; retained conservatively'
     ]
+    reason = ('unresolved before use: ' + '; '.join(blockers)
+              + '; plus the D8 conservative item') if blockers else \
+             'D8 conservative item retained (not derivable from CITATION.cff)'
     return {
         'module': 'citation_anchors/format',
         'anchor': a,
@@ -144,11 +148,10 @@ def citation_format(anchor=None):
         'suggested_citation_template': (
             f'{author_field}. {c.get("title", "NOT_FOUND")} '
             f'(Version {c.get("version", "NOT_FOUND")}). {c.get("date-released", "NOT_FOUND")}. '
-            f'Zenodo. DOI: PENDING_PUBLIC_ARCHIVE'
+            f'Zenodo. DOI: {c.get("doi", "PENDING_PUBLIC_ARCHIVE")}'
         ),
         'usable_as_is': False,
-        'usable_as_is_reason': 'unresolved before use: ' + '; '.join(blockers)
-                               + '; plus the D8 conservative item',
+        'usable_as_is_reason': reason,
         'placeholder_fields': sorted(set(placeholders)),
         'author_metadata': {
             'display': display,
