@@ -1,11 +1,11 @@
 # Contributing / 贡献与治理说明
 
-状态：**作者身份与通讯方式已登记（AUTHOR_REGISTERED）**；公共仓库仍待绑定。
-在公开仓库建立前，本文件只描述流程，不构成"已有社区贡献"的证据。
+状态：**作者身份与通讯方式已登记、公共仓库已绑定（AUTHOR_REGISTERED / REPOSITORY_BOUND）**。
+本文件描述流程；`has_issues=true` 只说明可提 issue，**不构成"已有社区贡献"的证据**。
 
 ## 1. 参与路径
 
-- 问题与建议：在公共仓库的 issue tracker 提交（仓库地址见 `CODE_METADATA.md` C2，当前为 `PENDING_PUBLIC_REPOSITORY`）。
+- 问题与建议：在 `https://github.com/yangyu8891/aadp-tool/issues` 提交（见 `CODE_METADATA.md` C2）。
 - 代码变更：fork + pull request，须附：变更动机、影响的命令、新增/更新的夹具、以及 `python -m aadp_tool verify` 的输出。
 - 夹具变更：任何 `fixtures/` 下的修改必须同步重跑 `build_manifest.py`，并在 PR 中说明哈希变化原因。
 
@@ -34,7 +34,7 @@ CI 在 `.github/workflows/ci.yml` 执行同样的命令集。
 ## 4. 支持与治理预期
 
 - 维护者：杨宇（太平养老保险股份有限公司；ORCID 0009-0000-1360-9120）。
-- 维护模式：单人/小团队维护，issue 响应时间不作承诺（需在仓库公开后修订本段）。
+- 维护模式：单人/小团队维护，issue 响应时间不作承诺（公开仓库已绑定，本段待有实际贡献记录后再修订）。
 - 支持邮箱：yangyu8819@outlook.com（见 `CODE_METADATA.md` C8）。
 - 行为准则与许可：MIT（见 `LICENSE`）；贡献即视为同意按 MIT 授权。
 - AI 使用披露：见 `AI_USAGE_DISCLOSURE.md`（JOSS 2026 要求）。

@@ -1,17 +1,17 @@
 # Code metadata (SoftwareX OSP template, C1–C8)
 
-状态：**模板就绪（TEMPLATE_READY）**。C1/C3/C4/C5/C6/C8 已填实；C2/C7
-依赖公共仓库，标为 `PENDING`，**不得**在投稿前填入虚构值。
+状态：**仓库已绑定（REPOSITORY_BOUND）**。C1–C8 均已填实；存档 DOI 与
+SoftwareX `Licence.txt` 仍待补，**不得**在投稿前填入虚构值。
 
 | Nr | Code metadata description | Metadata |
 |---|---|---|
 | C1 | Current code version | 0.5.0 |
-| C2 | Permanent link to code/repository used for this code version | `PENDING_PUBLIC_REPOSITORY` — GitHub 仓库为 SoftwareX 强制要求；需含 Zenodo/figshare 存档 DOI |
+| C2 | Permanent link to code/repository used for this code version | `https://github.com/yangyu8891/aadp-tool`（`public`、`main`、tag `v0.5.0`）；SoftwareX 强制的 GitHub 仓库已满足；Zenodo/figshare 存档 DOI 仍待 V5 |
 | C3 | Legal code license | MIT（见 `LICENSE`；SoftwareX 亦要求 `Licence.txt`，公开仓库中需按刊社模板补一份同名文件） |
-| C4 | Code versioning system used | git（`PENDING_PUBLIC_REPOSITORY` 建立后生效；当前工作区无 git 历史） |
+| C4 | Code versioning system used | git（公开仓库已建立，见 C2；公开历史为正常 commit，无 force push） |
 | C5 | Software code languages, tools and services used | Python 3（≥3.9），标准库；无第三方运行时依赖 |
 | C6 | Compilation requirements, operating environments and dependencies | 无需编译；`python -m aadp_tool`；可选 `pip install -e .`（见 `pyproject.toml`）；GitHub Actions CI 见 `.github/workflows/ci.yml` |
-| C7 | Link to developer documentation/manual | `PENDING_PUBLIC_REPOSITORY`（README.md、CONTRIBUTING.md、DATA_AVAILABILITY.md、AI_USAGE_DISCLOSURE.md 已就绪） |
+| C7 | Link to developer documentation/manual | `https://github.com/yangyu8891/aadp-tool`（仓库根 README.md、CONTRIBUTING.md、DATA_AVAILABILITY.md、AI_USAGE_DISCLOSURE.md 已就绪） |
 | C8 | Support email for questions | yangyu8819@outlook.com |
 
 ## 配套就绪项

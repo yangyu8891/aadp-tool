@@ -109,8 +109,8 @@ def report(anchor=None):
 def citation_format(anchor=None):
     """Suggest a citation string WITHOUT fabricating identifiers.
 
-    A usable citation needs real authorship and a persistent identifier; both
-    are placeholders in CITATION.cff, so the result is explicitly unusable as-is.
+    Authorship and the public repository URL are real values in CITATION.cff;
+    the archived DOI is still absent, so the result is unusable as-is.
     """
     d = load()
     c = cff_top_level()
@@ -126,16 +126,17 @@ def citation_format(anchor=None):
     author_field = display or 'AADP Tool contributors (PLACEHOLDER_NOT_SUPPLIED)'
     if 'PENDING_PUBLIC_REPOSITORY' in c.get('repository-code', ''):
         placeholders.append('repository-code')
-    required = []
+    blockers = []
     if not display or not has_orcid:
-        required.append('real author name(s), affiliation(s) and ORCID (V6)')
+        blockers.append('real author name(s), affiliation(s) and ORCID (V6)')
     if 'PENDING_PUBLIC_REPOSITORY' in c.get('repository-code', ''):
-        required.append('public repository URL (V1)')
+        blockers.append('public repository URL (V1)')
     if 'doi' not in c or 'PENDING' in c.get('doi', ''):
-        required.append('Zenodo concept DOI and versioned DOI (V5)')
-    required.append(
+        blockers.append('Zenodo concept DOI and versioned DOI (V5)')
+    required = list(blockers) + [
         'fixture redistribution rights confirmation (D8) - recorded in '
-        'ADOPTION_CLOCK.md V7, not derivable from CITATION.cff; retained conservatively')
+        'ADOPTION_CLOCK.md V7, not derivable from CITATION.cff; retained conservatively'
+    ]
     return {
         'module': 'citation_anchors/format',
         'anchor': a,
@@ -146,7 +147,8 @@ def citation_format(anchor=None):
             f'Zenodo. DOI: PENDING_PUBLIC_ARCHIVE'
         ),
         'usable_as_is': False,
-        'usable_as_is_reason': 'public repository URL and archived DOI still pending',
+        'usable_as_is_reason': 'unresolved before use: ' + '; '.join(blockers)
+                               + '; plus the D8 conservative item',
         'placeholder_fields': sorted(set(placeholders)),
         'author_metadata': {
             'display': display,

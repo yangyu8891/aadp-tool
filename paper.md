@@ -16,10 +16,11 @@ bibliography: paper.bib
 
 > **STATUS: TEMPLATE_SKELETON — NOT SUBMITTABLE.**
 > This file exists so the manuscript scaffolding is publication-ready, not so that
-> a submission can be claimed. As of 2026-12-25 the JOSS 2026 pre-review hard gate
-> "public development history ≥ 6 months" and "demonstrated research impact" are
-> `NOT_MET`, and the SoftwareX mandatory GitHub repository / Licence.txt are
-> `PENDING_PUBLIC_REPOSITORY`. Do not submit until those are satisfied.
+> a submission can be claimed. As of 2026-12-26 the JOSS 2026 pre-review hard
+> gates "public development history ≥ 6 months" and "demonstrated research impact"
+> are `NOT_MET`. The SoftwareX mandatory GitHub repository now exists at
+> `https://github.com/yangyu8891/aadp-tool`; the `Licence.txt` alias and the Zenodo
+> archive DOI remain pending. Do not submit until those are satisfied.
 
 # Summary
 
