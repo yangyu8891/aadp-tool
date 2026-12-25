@@ -36,5 +36,5 @@ CI 在 `.github/workflows/ci.yml` 执行同样的命令集。
 - 维护者：杨宇（太平养老保险股份有限公司；ORCID 0009-0000-1360-9120）。
 - 维护模式：单人/小团队维护，issue 响应时间不作承诺（公开仓库已绑定，本段待有实际贡献记录后再修订）。
 - 支持邮箱：yangyu8819@outlook.com（见 `CODE_METADATA.md` C8）。
-- 行为准则与许可：MIT（见 `LICENSE`）；贡献即视为同意按 MIT 授权。
+- 行为准则与许可：MIT（见 `LICENSE`；SoftwareX 别名 `Licence.txt`）；版权归属说明见 `LICENSE_NOTE.md`；贡献即视为同意按 MIT 授权。
 - AI 使用披露：见 `AI_USAGE_DISCLOSURE.md`（JOSS 2026 要求）。

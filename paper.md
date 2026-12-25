@@ -6,10 +6,12 @@ tags:
   - preregistration
   - reproducibility
 authors:
-  - name: 'AADP Tool contributors'
-    note: 'Placeholder — real author names, affiliations and ORCID required before submission'
+  - name: '杨宇'
+    affiliation: 1
+    orcid: '0009-0000-1360-9120'
 affiliations:
-  - name: 'PENDING_AFFILIATION'
+  - name: '太平养老保险股份有限公司'
+    index: 1
 date: 25 December 2026
 bibliography: paper.bib
 ---
@@ -19,8 +21,10 @@ bibliography: paper.bib
 > a submission can be claimed. As of 2026-12-26 the JOSS 2026 pre-review hard
 > gates "public development history ≥ 6 months" and "demonstrated research impact"
 > are `NOT_MET`. The SoftwareX mandatory GitHub repository now exists at
-> `https://github.com/yangyu8891/aadp-tool`; the `Licence.txt` alias and the Zenodo
-> archive DOI remain pending. Do not submit until those are satisfied.
+> `https://github.com/yangyu8891/aadp-tool`; the `Licence.txt` alias is provided and
+> the Zenodo concept DOI is `10.5281/zenodo.25635436`. Author metadata is real, but
+> this file remains a skeleton with bracketed section placeholders and a
+> `paper.bib` that has not been written. Do not submit.
 
 # Summary
 

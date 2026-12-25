@@ -126,7 +126,7 @@ aadp_tool/
 
 | 文件 | 用途 | 状态 |
 |---|---|---|
-| `LICENSE` / `pyproject.toml` | MIT 许可与标准打包/安装元数据 | 已就绪；版权持有人已由作者确认为个人 |
+| `LICENSE` / `pyproject.toml` | MIT 许可与标准打包/安装元数据 | 已就绪；版权持有人已由作者确认为个人；`Licence.txt` 别名与 `LICENSE_NOTE.md` 已补，`LICENSE` 保持标准全文 |
 | `CITATION.cff` / `codemeta.json` | 引用与软件元数据 | 已就绪；真实作者、单位、ORCID、通讯邮箱、仓库地址与 Zenodo concept DOI `10.5281/zenodo.25635436` 已填 |
 | `CONTRIBUTING.md` | 贡献路径、不可变更边界、本地验收 | 作者身份与维护邮箱已登记 |
 | `.github/workflows/ci.yml` | 3 个 Python 版本跑 `verify` + 命令冒烟 + 套件 | 已生效（runner 固定 `ubuntu-24.04`，覆盖 3.11/3.12/3.13） |

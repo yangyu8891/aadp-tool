@@ -8,7 +8,7 @@
 |---|---|---|
 | C1 | Current code version | 0.5.0 |
 | C2 | Permanent link to code/repository used for this code version | `https://github.com/yangyu8891/aadp-tool`（`public`、`main`、tag `v0.5.0`）；SoftwareX 强制的 GitHub 仓库已满足；Zenodo 存档 DOI 已生成（V5 `PROVIDED`）：concept DOI `10.5281/zenodo.25635436`、v0.5.0 version DOI `10.5281/zenodo.25635437`，归档件 `yangyu8891/aadp-tool-v0.5.0.zip` |
-| C3 | Legal code license | MIT（见 `LICENSE`；SoftwareX 亦要求 `Licence.txt`，公开仓库中需按刊社模板补一份同名文件） |
+| C3 | Legal code license | MIT（见 `LICENSE`）；SoftwareX 要求的 `Licence.txt` 同内容别名已补；版权归个人的说明移至 `LICENSE_NOTE.md`，使 `LICENSE` 保持标准全文以供机器识别 |
 | C4 | Code versioning system used | git（公开仓库已建立，见 C2；公开历史为正常 commit，无 force push） |
 | C5 | Software code languages, tools and services used | Python 3（≥3.9），标准库；无第三方运行时依赖 |
 | C6 | Compilation requirements, operating environments and dependencies | 无需编译；`python -m aadp_tool`；可选 `pip install -e .`（见 `pyproject.toml`）；GitHub Actions CI 见 `.github/workflows/ci.yml` |

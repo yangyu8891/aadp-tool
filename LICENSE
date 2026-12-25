@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-Licence note (publication readiness, not a legal claim about provenance):
-This file is added for publication-readiness compliance (SoftwareX requires
-"Licence.txt"; PLOS ONE and JOSS require an OSI-approved licence). The
-copyright holder line was replaced on 2026-12-25 with the author-supplied
-name. The author confirmed on 2026-12-25 that the copyright is held
-personally, not by the employer; the affiliation is recorded in
-CITATION.cff and codemeta.json for attribution only. No third-party code
-is bundled: all Python sources in core/ are original to this tool package.
