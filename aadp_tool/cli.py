@@ -13,8 +13,11 @@ from .core import decision as impl
 
 HERE = Path(__file__).resolve().parent
 FIX = HERE / 'fixtures'
-DEFAULT_ARCHIVE = (HERE.parent.parent / '_audit_work/bundle/'
+DEFAULT_ARCHIVE = (HERE.parent.parent.parent / '_audit_work/bundle/'
                    'Aggregation_Audit_Research_Bundle_2026-12-25/01_aadp_profile')
+# HERE is the package directory; its parent is the repository root, so the
+# archived research bundle sits three levels up in the original workspace.
+# In a public clone the bundle is absent and verify reports SKIPPED_ARCHIVE_ABSENT.
 
 
 def dump(obj, out=None):

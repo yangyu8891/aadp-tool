@@ -8,9 +8,10 @@ from __future__ import annotations
 from pathlib import Path
 import json, re
 
-HERE = Path(__file__).resolve().parent.parent
+HERE = Path(__file__).resolve().parent.parent  # package root (aadp_tool/)
+REPO = HERE.parent                             # repository root, where CITATION.cff lives
 FIX = HERE / 'fixtures' / 'citation_anchors.json'
-CFF = HERE / 'CITATION.cff'
+CFF = REPO / 'CITATION.cff'
 
 
 def load():
@@ -138,7 +139,7 @@ def citation_format(anchor=None):
     return {
         'module': 'citation_anchors/format',
         'anchor': a,
-        'source': 'aadp_tool/CITATION.cff (real file; top-level scalars and real authors block)',
+        'source': 'CITATION.cff at repository root (real file; top-level scalars and real authors block)',
         'suggested_citation_template': (
             f'{author_field}. {c.get("title", "NOT_FOUND")} '
             f'(Version {c.get("version", "NOT_FOUND")}). {c.get("date-released", "NOT_FOUND")}. '
