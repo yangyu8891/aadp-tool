@@ -20,7 +20,12 @@ DEFAULT_ARCHIVE = (HERE.parent.parent / '_audit_work/bundle/'
 def dump(obj, out=None):
     text = json.dumps(obj, indent=2, sort_keys=True, ensure_ascii=False) + '\n'
     if out:
-        Path(out).write_text(text, encoding='utf-8')
+        p = Path(out)
+        # A fresh clone has no results/ directory: create it instead of
+        # failing with FileNotFoundError. write_bytes keeps LF on Windows so
+        # emitted reports are byte-identical across platforms.
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_bytes(text.encode('utf-8'))
         print(f'written: {out}')
     else:
         sys.stdout.write(text)
