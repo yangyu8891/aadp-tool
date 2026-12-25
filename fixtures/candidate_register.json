@@ -1,0 +1,187 @@
+{
+  "purpose": "按 evidence_search_protocol.md 执行的系统性证据重寻：候选逐条 C1-C5 判定登记册",
+  "date": "2026-12-25",
+  "protocol": "evidence_search_protocol.md",
+  "scope": "本地(D盘工作区+workspace) -> brze 通道 -> 公开网络；档案内 9 候选已在 admission_record.json 审查，本册只登记档案外新发现与通道层",
+  "rule": "PROSPECTIVE §2 任一不满足即整体不启动；不降低标准；无证据即 NOT_SATISFIED；仅对有可复核证据的项目打勾",
+  "condition_taxonomy": {
+    "note": "分析用分层，不构成准入判定；判定仍按 §2 严格五条件",
+    "T-A_protocol_mechanism": {
+      "conditions": ["C3"],
+      "meaning": "时间外冻结/注册窗口/哈希留痕等可由公共基础设施结构性满足的条件",
+      "public_systems_solvable": true
+    },
+    "T-B_task_institution": {
+      "conditions": ["C1", "C2", "C4", "C5"],
+      "meaning": "预先独立标定的任务、相同目标且可量化误差、真实取证人时与错判后果、业主书面认可——依赖操作方/业主的实际决策场景与机构行为",
+      "public_systems_solvable": false,
+      "reason": "公开数据平台提供的是预测/评测任务与模型误差，不提供 AADP 的决策取证任务、业主定义的损失与阈值、统一人时台账或书面认可文件"
+    }
+  },
+  "candidates": [
+    {
+      "id": "E1",
+      "name": "TS-Arena (KDD '26) / Forecast Pre-Registration Protocol",
+      "layer": "公开网络",
+      "type": "公共预测评测基础设施",
+      "source": "https://ts-arena.live/about ; https://arxiv.org/pdf/2512.20761 ; KDD '26 pp.9558-9568",
+      "conditions": {
+        "C1": {"verdict": "NOT_SATISFIED", "basis": "任务为时间序列基础模型预测精度评测，不是预先独立标定的决策取证判定任务；不同来源数据用于同一评测管线", "evidence": ["ts-arena.live/about", "arXiv 2512.20761 §2"]},
+        "C2": {"verdict": "NOT_SATISFIED", "basis": "有 MASE/ELO/95% 置信区间等可量化误差，但目标不是 AADP 的错误宣称率/总人时，无业主定义的同一目标", "evidence": ["ts-arena.live/about"]},
+        "C3": {"verdict": "PARTIAL_AT_PROTOCOL_LEVEL", "basis": "FPRP 要求提交窗口在下一 ground-truth 值存在之前关闭，结构性满足'冻结在观察之前'；但未见与本框架 target/loss/threshold 对应的提交级 SHA-256 冻结凭证，且其 §4.1 存在模型'回溯参与'(retrospectively started) 的记录", "evidence": ["arXiv 2512.20761 §2/§4.1", "openreview TcKLyWrfZT"]},
+        "C4": {"verdict": "NOT_SATISFIED", "basis": "无统一人时/采购查询费用/错判后果的分层台账", "evidence": ["ts-arena.live/about"]},
+        "C5": {"verdict": "NOT_SATISFIED", "basis": "大学研究平台与竞赛组织者不等同本框架操作方/业主；无书面认可 AADP 目标、损失与阈值", "evidence": ["ts-arena.live/about"]}
+      },
+      "overall": "NOT_ADMISSIBLE",
+      "decisive_gap": "C1/C2/C4/C5；C3 仅在协议层面有结构性机制，不构成 §2 意义上的满足"
+    },
+    {
+      "id": "E2",
+      "name": "TS-Arena-Archive (HuggingFace DAG-UPB)",
+      "layer": "公开网络",
+      "type": "季度离线归档",
+      "source": "https://ts-arena.live/backtesting-archive ; https://cdn-avatars.qwak.ai/datasets/DAG-UPB/TS-Arena-Archive/tree/main",
+      "conditions": {
+        "C1": {"verdict": "NOT_SATISFIED", "basis": "归档为离线评测快照，无独立标定任务", "evidence": ["backtesting-archive Usage Guidelines"]},
+        "C2": {"verdict": "NOT_SATISFIED", "basis": "明确 'Self-reported results ... are not official rankings'，目标与 AADP 不同", "evidence": ["backtesting-archive Usage Guidelines"]},
+        "C3": {"verdict": "NOT_SATISFIED", "basis": "季度快照（首个含 Q1 2026，commits 2026-04-17/20/21）、要求 'training cutoff strictly before evaluation period'，属归档后离线评估；不是规则与阈值在观察结果之前冻结并留哈希的 matched 实验", "evidence": ["backtesting-archive", "TS-Arena-Archive commit history"]},
+        "C4": {"verdict": "NOT_SATISFIED", "basis": "无人时/费用/错判后果记录", "evidence": ["TS-Arena-Archive README"]},
+        "C5": {"verdict": "NOT_SATISFIED", "basis": "无业主书面认可", "evidence": ["backtesting-archive"]}
+      },
+      "overall": "NOT_ADMISSIBLE",
+      "decisive_gap": "五条件全不满足；归档时间戳不等于前瞻冻结"
+    },
+    {
+      "id": "E3",
+      "name": "protostar-climate-2026 PREREGISTRATION (HuggingFace)",
+      "layer": "公开网络",
+      "type": "带哈希的预注册气候预测核验",
+      "source": "https://huggingface.co/datasets/zhoism/protostar-climate-2026/raw/main/code/verify/PREREGISTRATION.md",
+      "conditions": {
+        "C1": {"verdict": "NOT_SATISFIED", "basis": "为气候指标预测评分，非决策取证判定任务", "evidence": ["PREREGISTRATION.md"]},
+        "C2": {"verdict": "NOT_SATISFIED", "basis": "真值来源 NOAA GHCN-Daily 明确、误差可量化，但目标与 AADP 不同且无业主定义目标", "evidence": ["PREREGISTRATION.md Truth/Score"]},
+        "C3": {"verdict": "NOT_SATISFIED", "basis": "文件写明 'before any 2019-2025 observation was downloaded' 且有 commit 16b77a7 与 SHA-256；但 2019-2025 天气观测在物理上早已发生，属'形式冻结 + 观察在先但作者未查看'，不是观察结果之前的冻结", "evidence": ["PREREGISTRATION.md What is frozen"]},
+        "C4": {"verdict": "NOT_SATISFIED", "basis": "无取证人时/费用/错判后果", "evidence": ["PREREGISTRATION.md"]},
+        "C5": {"verdict": "NOT_SATISFIED", "basis": "无业主书面认可", "evidence": ["PREREGISTRATION.md"]}
+      },
+      "overall": "NOT_ADMISSIBLE",
+      "decisive_gap": "与 CP091/CP099 历史回放同类：形式冻结不等于时间外；C1/C2/C4/C5 亦缺"
+    },
+    {
+      "id": "E4",
+      "name": "World-Cup-2026 pre-registered forecasts (HuggingFace Space)",
+      "layer": "公开网络",
+      "type": "不可变提交 + manifest 哈希的前瞻预测留痕",
+      "source": "https://huggingface.co/spaces/build-small-hackathon/World-Cup-2026-predicition/blob/f8a17aec0b1a4df341efadaa72632b72c8763a89/predictions/README.md",
+      "conditions": {
+        "C1": {"verdict": "NOT_SATISFIED", "basis": "赛事结果预测，非独立标定的取证判定任务", "evidence": ["predictions/README.md"]},
+        "C2": {"verdict": "NOT_SATISFIED", "basis": "与实际结果可比，但目标非 AADP 错误宣称率/人时", "evidence": ["predictions/README.md Track Record"]},
+        "C3": {"verdict": "PARTIAL_AT_PROTOCOL_LEVEL", "basis": "文件不可变、目录须在比赛日前创建、manifest.json 记 forecast.json 的 SHA-256、明确区分 'eligible for strict prospective scoring' 与 'historical evidence / legacy'；机制上满足冻结在观察之前并留哈希，但冻结的是赛果预测而非本框架 target/loss/threshold", "evidence": ["predictions/README.md Rules / Exact-Kickoff Live Proof"]},
+        "C4": {"verdict": "NOT_SATISFIED", "basis": "无人时/费用/错判后果台账", "evidence": ["predictions/README.md"]},
+        "C5": {"verdict": "NOT_SATISFIED", "basis": "无业主书面认可", "evidence": ["predictions/README.md"]}
+      },
+      "overall": "NOT_ADMISSIBLE",
+      "decisive_gap": "C3 机制范式存在但对象不符；C1/C2/C4/C5 缺"
+    },
+    {
+      "id": "E5",
+      "name": "Ink Decision Audit (15-point checklist)",
+      "layer": "公开网络",
+      "type": "决策审计方法论文档（范式类）",
+      "source": "https://github.com/Devaretanmay/ink/blob/main/docs/decision-audit.md",
+      "conditions": {
+        "C1": {"verdict": "NOT_SATISFIED", "basis": "有 Decision Definition / Outcome Source / Risk & Error Budget 等判据，但为框架文档而非可复核数据系统", "evidence": ["decision-audit.md 15-point checklist"]},
+        "C2": {"verdict": "NOT_SATISFIED", "basis": "有 Wilson 95% 下界与 error budget 概念，但无与本框架同一目标的可复核参照与估出的错误率", "evidence": ["decision-audit.md Stage 4"]},
+        "C3": {"verdict": "NOT_SATISFIED", "basis": "需初始化观察窗口，未见冻结哈希/时间戳记录", "evidence": ["decision-audit.md Evidence Availability"]},
+        "C4": {"verdict": "NOT_SATISFIED", "basis": "有 Current Cost(月度 token 费) 与 latency，但非统一人时/发票/错判后果的分层台账", "evidence": ["decision-audit.md"]},
+        "C5": {"verdict": "NOT_SATISFIED", "basis": "'We never weaken qualification thresholds'，但无业主书面认可 AADP 目标/损失/阈值文件", "evidence": ["decision-audit.md Important"]}
+      },
+      "overall": "NOT_ADMISSIBLE",
+      "decisive_gap": "提供方法论形态（含负结果即好结果、不弱化阈值），不提供五条件可核验证据"
+    },
+    {
+      "id": "E6",
+      "name": "Cost-aware ticket classification preprint (47,837 tickets)",
+      "layer": "公开网络",
+      "type": "显式损失模型的决策策略研究（范式类）",
+      "source": "https://www.digitalapplied.com/blog/ai-triage-human-review-cost",
+      "conditions": {
+        "C1": {"verdict": "NOT_SATISFIED", "basis": "工单分类任务，非独立标定的取证判定任务", "evidence": ["blog §02"]},
+        "C2": {"verdict": "NOT_SATISFIED", "basis": "有 held-out 与阈值 0.60，但目标与 AADP 不同", "evidence": ["blog §02"]},
+        "C3": {"verdict": "NOT_SATISFIED", "basis": "预印本版本需保留，无本框架意义的观察前冻结哈希", "evidence": ["blog §02 preprints"]},
+        "C4": {"verdict": "NOT_SATISFIED", "basis": "成本 0/1/5 为 'assigned cost units rather than dollars' 的假设单位，非真实人时/发票/错判后果；文中亦指出假设需由 operational owner 可辩护地替换", "evidence": ["blog §02/§03"]},
+        "C5": {"verdict": "NOT_SATISFIED", "basis": "无业主书面认可文件", "evidence": ["blog §02"]}
+      },
+      "overall": "NOT_ADMISSIBLE",
+      "decisive_gap": "C4 的假设单位不能当真实成本；与 MUST-NOT-05/06 禁止替代终点一致"
+    },
+    {
+      "id": "E7",
+      "name": "TDABC decision-cost illustration",
+      "layer": "公开网络",
+      "type": "成本建模说明（范式类）",
+      "source": "https://costandprofitability.com/?p=991985",
+      "conditions": {
+        "C1": {"verdict": "NOT_SATISFIED", "basis": "账目映射决策的成本示例", "evidence": ["article"]},
+        "C2": {"verdict": "NOT_SATISFIED", "basis": "目标为自动化盈亏平衡，非 AADP 决策审计", "evidence": ["article"]},
+        "C3": {"verdict": "NOT_SATISFIED", "basis": "无冻结/哈希/时间外记录", "evidence": ["article"]},
+        "C4": {"verdict": "NOT_SATISFIED", "basis": "原文明确 'The numbers are invented for the illustration, labelled so throughout'；正是禁止虚构成本数字的正面案例", "evidence": ["article In brief"]},
+        "C5": {"verdict": "NOT_SATISFIED", "basis": "无业主书面认可", "evidence": ["article"]}
+      },
+      "overall": "NOT_ADMISSIBLE",
+      "decisive_gap": "人时/错判后果的计算范式存在，但该实例数字为编造，按协议 §4 不得用作 C4 证据"
+    },
+    {
+      "id": "E8",
+      "name": "brze 取数通道 (tushare 协议兼容代理)",
+      "layer": "brze",
+      "type": "历史行情/财务/宏观数据通道",
+      "source": "https://tu.brze.top ; D:/研究策略/研究报告/data_tools/brze_client.py ; results/brze_probe.json",
+      "conditions": {
+        "C1": {"verdict": "NOT_SATISFIED", "basis": "接口族为日/周/月线、指数、估值、宏观、财务三表；无独立标定协议", "evidence": ["brze_client.py", "user_info"]},
+        "C2": {"verdict": "NOT_SATISFIED", "basis": "行情数据无与 AADP 决策审计目标相同的可复核参照", "evidence": ["brze skill《brze 接口源·数据获取》"]},
+        "C3": {"verdict": "NOT_SATISFIED", "basis": "历史行情属回放类，规则与阈值未在观察之前冻结留哈希", "evidence": ["brze_client.py"]},
+        "C4": {"verdict": "NOT_SATISFIED", "basis": "无取证人时/采购费用/错判后果", "evidence": ["brze_probe.json"]},
+        "C5": {"verdict": "NOT_SATISFIED", "basis": "无业主书面认可", "evidence": ["brze_probe.json"]}
+      },
+      "overall": "NOT_ADMISSIBLE",
+      "decisive_gap": "通道可用（user_info OK）但数据类型与五条件不匹配"
+    },
+    {
+      "id": "E9",
+      "name": "本地 D 盘与 workspace 有界扫描",
+      "layer": "本地",
+      "type": "扫描层记录（非候选系统）",
+      "source": "local_scan.md",
+      "conditions": {
+        "C1": {"verdict": "NOT_SATISFIED", "basis": "命中均为资产配置/回测审计脚本", "evidence": ["local_scan.md"]},
+        "C2": {"verdict": "NOT_SATISFIED", "basis": "无与 AADP 同一目标的可复核参照", "evidence": ["local_scan.md"]},
+        "C3": {"verdict": "NOT_SATISFIED", "basis": "无前瞻冻结哈希/时间戳；关键词 truth/prospective/前瞻/真值/endorse/认可 0 命中", "evidence": ["local_scan.md"]},
+        "C4": {"verdict": "NOT_SATISFIED", "basis": "命中为回测成本敏感性与交易成本文献，非统一人时/发票/错判后果", "evidence": ["local_scan.md"]},
+        "C5": {"verdict": "NOT_SATISFIED", "basis": "无业主书面认可文件", "evidence": ["local_scan.md"]}
+      },
+      "overall": "NOT_ADMISSIBLE",
+      "decisive_gap": "本地无相关证据基"
+    }
+  ],
+  "summary": {
+    "candidates_registered": 9,
+    "archived_candidates_previously_reviewed": 9,
+    "conditions_satisfied_overall": 0,
+    "conditions_total": 5,
+    "C3_partial_at_protocol_level": ["E1", "E4"],
+    "overall": "STAGE3_NOT_STARTED",
+    "disposition": ["实验不启动", "把本草案连同负证据收敛为短文", "停止扩张研究框架（对工程补齐的解除见 v9.56 §9 D4）"],
+    "value_claim_fixed": "防止错误宣称 / 明确拒绝边界",
+    "boundary": "本次为按预注册协议的系统性搜寻（本地→brze→公开网络），消去了上一轮'仅档案内候选审查'的边界；但仍不是绝对穷尽全网，不证明'不存在满足五条件的系统'",
+    "new_finding": "C3 型（时间外冻结）条件在公共基础设施中已有成熟范式并结构性可满足；C1/C2/C4/C5 属任务与机构条件，公开数据源原理性不可满足"
+  },
+  "prohibitions_observed": [
+    "未把历史回放/归档时间戳/形式冻结冒充前瞻",
+    "未挪用 CP088（冻结 2026-12-22，最早 2027-02-12 UTC，本轮未到期）",
+    "未把假设成本单位或编造数字当作 C4 证据",
+    "未把协议层面 C3 机制当作 §2 意义上的条件满足",
+    "未虚构业主书面认可或人时数字",
+    "凭证未落代码/日志/URL/聊天；brze 单线程仅 1 次调用"
+  ]
+}

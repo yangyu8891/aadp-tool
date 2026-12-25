@@ -1,0 +1,187 @@
+{
+  "source": "CP102 manual_tables.json; Census 2020 PES Estimation Methods (Sept 2022) Tables 6-7",
+  "expected_source": "CP102 results/diagnostics.json (with_factors)",
+  "note": "gap and old-total intervals are in percentage points / percent; multiply AADP Fraction bounds by 100",
+  "groups": [
+    {
+      "age": "18-24",
+      "race": "Black",
+      "p": "0.98",
+      "d": "0.99",
+      "a": "1.002",
+      "b": "0.998",
+      "expected_gap": {
+        "gate": "PASS",
+        "lo_pp": 0.0755667506,
+        "hi_pp": 0.1240554156
+      },
+      "expected_old": {
+        "gate": "PASS",
+        "lo_pct": 0.150225338,
+        "hi_pct": 0.2468578875
+      }
+    },
+    {
+      "age": "18-24",
+      "race": "Non-Black",
+      "p": "1.02",
+      "d": "1.05",
+      "a": "1.014",
+      "b": "0.986",
+      "expected_gap": {
+        "gate": "PASS",
+        "lo_pp": 0.6806643322,
+        "hi_pp": 0.7194788988
+      },
+      "expected_old": {
+        "gate": "FAIL",
+        "lo_pct": 1.3919585594,
+        "hi_pct": 1.471334348
+      }
+    },
+    {
+      "age": "25-29",
+      "race": "Black",
+      "p": "0.89",
+      "d": "0.93",
+      "a": "1.027",
+      "b": "0.976",
+      "expected_gap": {
+        "gate": "FAIL",
+        "lo_pp": 1.2455,
+        "hi_pp": 1.2932470749
+      },
+      "expected_old": {
+        "gate": "FAIL",
+        "lo_pct": 2.4065540195,
+        "hi_pct": 2.50243309
+      }
+    },
+    {
+      "age": "25-29",
+      "race": "Non-Black",
+      "p": "1.00",
+      "d": "1.02",
+      "a": "1.009",
+      "b": "0.991",
+      "expected_gap": {
+        "gate": "PASS",
+        "lo_pp": 0.425,
+        "hi_pp": 0.475
+      },
+      "expected_old": {
+        "gate": "PASS",
+        "lo_pct": 0.857286939,
+        "hi_pct": 0.9591115598
+      }
+    },
+    {
+      "age": "30-49",
+      "race": "Black",
+      "p": "0.85",
+      "d": "0.92",
+      "a": "1.043",
+      "b": "0.963",
+      "expected_gap": {
+        "gate": "FAIL",
+        "lo_pp": 1.9679334677,
+        "hi_pp": 2.0031238527
+      },
+      "expected_old": {
+        "gate": "FAIL",
+        "lo_pct": 3.7882719253,
+        "hi_pct": 3.8560134164
+      }
+    },
+    {
+      "age": "30-49",
+      "race": "Non-Black",
+      "p": "0.99",
+      "d": "1.00",
+      "a": "1.007",
+      "b": "0.993",
+      "expected_gap": {
+        "gate": "PASS",
+        "lo_pp": 0.3263105447,
+        "hi_pp": 0.3731366373
+      },
+      "expected_old": {
+        "gate": "PASS",
+        "lo_pct": 0.6542526422,
+        "hi_pct": 0.7481389578
+      }
+    },
+    {
+      "age": "50-64",
+      "race": "Black",
+      "p": "0.83",
+      "d": "0.90",
+      "a": "1.039",
+      "b": "0.967",
+      "expected_gap": {
+        "gate": "FAIL",
+        "lo_pp": 1.7711171662,
+        "hi_pp": 1.7974114441
+      },
+      "expected_old": {
+        "gate": "FAIL",
+        "lo_pct": 3.3591731266,
+        "hi_pct": 3.4107448934
+      }
+    },
+    {
+      "age": "50-64",
+      "race": "Non-Black",
+      "p": "0.95",
+      "d": "0.97",
+      "a": "1.010",
+      "b": "0.990",
+      "expected_gap": {
+        "gate": "PASS",
+        "lo_pp": 0.4859335038,
+        "hi_pp": 0.512915601
+      },
+      "expected_old": {
+        "gate": "UNKNOWN",
+        "lo_pct": 0.9591115598,
+        "hi_pct": 1.0129069242
+      }
+    },
+    {
+      "age": "65+",
+      "race": "Black",
+      "p": "0.70",
+      "d": "0.71",
+      "a": "1.006",
+      "b": "0.996",
+      "expected_gap": {
+        "gate": "PASS",
+        "lo_pp": 0.2261753902,
+        "hi_pp": 0.2651226708
+      },
+      "expected_old": {
+        "gate": "PASS",
+        "lo_pct": 0.3856290403,
+        "hi_pct": 0.4520341537
+      }
+    },
+    {
+      "age": "65+",
+      "race": "Non-Black",
+      "p": "0.84",
+      "d": "0.84",
+      "a": "1.003",
+      "b": "0.998",
+      "expected_gap": {
+        "gate": "PASS",
+        "lo_pp": 0.113760218,
+        "hi_pp": 0.136239782
+      },
+      "expected_old": {
+        "gate": "PASS",
+        "lo_pct": 0.2091866772,
+        "hi_pct": 0.2506265664
+      }
+    }
+  ]
+}

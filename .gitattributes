@@ -1,0 +1,4 @@
+# Keep LF in the working tree on every platform. Without this, a Windows
+# clone with core.autocrlf=true rewrites files to CRLF and the per-file
+# SHA-256 values in MANIFEST.json no longer reproduce.
+* text=auto eol=lf

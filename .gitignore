@@ -1,0 +1,19 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Local environments and build artifacts
+.venv/
+venv/
+build/
+dist/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+
+# Deliberately NOT ignored: MANIFEST.json, CITATION.cff, codemeta.json,
+# fixtures/, .github/workflows/ci.yml -- all are part of the citable release.

@@ -1,0 +1,347 @@
+{
+  "governance": "L4.claimed flip requires MUST-31 version proposal + MUST-32 suite pass; not done here",
+  "harness_sha256": "922935806e357ab6911609ace1fe14a6c2c6f77325040990d3acc9bec96fa66c",
+  "implementations": {
+    "independent": {
+      "file": "C:\\Users\\yang\\WorkBuddy\\spaces\\2026_12_25_19-37-13\\infrastructure_advance\\aadp_independent.py",
+      "sha256": "1892cfc250ae4af3a47a8401e2b8d1ecb5590807c0dd1b0faef0e513fa72851a"
+    },
+    "reference": {
+      "file": "C:\\Users\\yang\\WorkBuddy\\spaces\\2026_12_25_19-37-13\\_audit_work\\bundle\\Aggregation_Audit_Research_Bundle_2026-12-25\\01_aadp_profile\\aadp.py",
+      "sha256": "e1b1079c82dadcac23f205aee92c98994a15d37184b5fca4743e1ccf2edc6c4a"
+    }
+  },
+  "independence_notes": [
+    "independent implementation does not import aadp/fractions/decimal",
+    "rational arithmetic is a self-written integer-pair class",
+    "2x2 intersections solved by Gaussian elimination, not Cramer determinant",
+    "feasibility checked in sorted constraint order",
+    "field names, refusal states and digest algorithm are contract, not shared code"
+  ],
+  "public_case_set": {
+    "cli_example": 1,
+    "cp102_groups": 10,
+    "l1_fault_cases": 10,
+    "l3_certificate_cases": 5,
+    "objectives": 2,
+    "total_contracts": 37
+  },
+  "purpose": "L4 mutual recognition evidence (candidate, not an adoption claim)",
+  "result": {
+    "contracts_compared": 37,
+    "differences": [],
+    "discrepancies": 0,
+    "leaf_fields_compared": 687,
+    "leaf_fields_identical": 687,
+    "per_case": [
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "43a06f58dab19d580240dc0847f211f25368ba34cf5de87dc310e4f5183ff1b9",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 18-24 Black gap",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_18-24_Black_old",
+        "contract_digest": "1ce8350e4a5cdc48d3d8ea98ed480a4a0a9f0f1ddf1cfdc294f369a1041637cb",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 18-24 Black old",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_18-24_Non-Black_gap",
+        "contract_digest": "ab561497194a4f9c9a46988af705e48f90c5e6eb022056932447efb826735f3e",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 18-24 Non-Black gap",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_18-24_Non-Black_old",
+        "contract_digest": "c082269934514e55fc82956b1878b8c799be1984c668180963ca6d91d9d48302",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 18-24 Non-Black old",
+        "state": "REJECTED"
+      },
+      {
+        "case_id": "cp102_25-29_Black_gap",
+        "contract_digest": "ecddff939544f3b7fbca88bf676e76c3c61d30a3d1840cccc0dbf43a7fecf735",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 25-29 Black gap",
+        "state": "REJECTED"
+      },
+      {
+        "case_id": "cp102_25-29_Black_old",
+        "contract_digest": "4b3e77b852577eaeeed1101c679d08b42255986c611216cf897019c7f936e7b5",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 25-29 Black old",
+        "state": "REJECTED"
+      },
+      {
+        "case_id": "cp102_25-29_Non-Black_gap",
+        "contract_digest": "6b52fdc394ce27a1ed99a9bfa1f07865b1174473e57f52354b964cf00d436335",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 25-29 Non-Black gap",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_25-29_Non-Black_old",
+        "contract_digest": "56bc3a4009bfabe6f0f143f7c1e4c2994e8e68b2a861f2a513daf21009d65208",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 25-29 Non-Black old",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_30-49_Black_gap",
+        "contract_digest": "530d2b4e34eb4a928b0392ce41398545c1f43776eab6181c504dda615cf8ea53",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 30-49 Black gap",
+        "state": "REJECTED"
+      },
+      {
+        "case_id": "cp102_30-49_Black_old",
+        "contract_digest": "bce7d7c98200155281604cbd18f20aaa5eb7f8a25752ed544b3328475037a724",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 30-49 Black old",
+        "state": "REJECTED"
+      },
+      {
+        "case_id": "cp102_30-49_Non-Black_gap",
+        "contract_digest": "0e6fc593889b499c4532b09094c1df615884df4970a9c4aa896fec04ff0d254e",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 30-49 Non-Black gap",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_30-49_Non-Black_old",
+        "contract_digest": "484b0eb79f2101fba92ec6d0d71e48098fe1b2e39c12f796788fb74eb185ecdf",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 30-49 Non-Black old",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_50-64_Black_gap",
+        "contract_digest": "7e1010a722208c4106e546024bdc462faa5caff0686232122265c1fbd0140639",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 50-64 Black gap",
+        "state": "REJECTED"
+      },
+      {
+        "case_id": "cp102_50-64_Black_old",
+        "contract_digest": "3d6b94c671de4ef9833d9ce45fa0812d085de01cd8f8e286859fb008580b6408",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 50-64 Black old",
+        "state": "REJECTED"
+      },
+      {
+        "case_id": "cp102_50-64_Non-Black_gap",
+        "contract_digest": "786a54b05f77d69f2386af956ef1492a493452945f043d590cf731eb409663ab",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 50-64 Non-Black gap",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_50-64_Non-Black_old",
+        "contract_digest": "8fb4b1de177234562c6f1554a944fadef2afbcbb736fdc223775fd4d5c8be5a9",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 50-64 Non-Black old",
+        "state": "UNRESOLVED"
+      },
+      {
+        "case_id": "cp102_65+_Black_gap",
+        "contract_digest": "ab06ecec0e1ac33de86c580d6c7266b221af225b7a85170ba105c2e5cf902929",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 65+ Black gap",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_65+_Black_old",
+        "contract_digest": "5d688e0b6b9d0f89e320b1cce75b6c43f93f11abd5031964b37fe504a51e2d6a",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 65+ Black old",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_65+_Non-Black_gap",
+        "contract_digest": "78bf86c51beca8fea3b9bd39c95313013a2b64a2719697715227be0666d7730a",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 65+ Non-Black gap",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_65+_Non-Black_old",
+        "contract_digest": "8502411949b077f17c8dd0e4d640051e0c54806a5d93d462702a40b4ce1dcb7c",
+        "differences": 0,
+        "fields": 21,
+        "label": "L2 65+ Non-Black old",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "2e34e79c3ac4163f0699a9fd2dea9f1053a37744ecb855d90d2ed8703ef79f9c",
+        "differences": 0,
+        "fields": 13,
+        "label": "L1 fault target mismatch",
+        "state": "REFUSED_TARGET_MISMATCH"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "45d074f3a1c6fa744c94abb2975c0275a4baf43ebc0037d05b30c6221b042150",
+        "differences": 0,
+        "fields": 13,
+        "label": "L1 fault scope mismatch",
+        "state": "REFUSED_SCOPE_MISMATCH"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "1eb9a1cb96f3efd7dca10ebe25bc603894bb2cb2e79f00f80595601d22c30844",
+        "differences": 0,
+        "fields": 13,
+        "label": "L1 fault incomplete frame",
+        "state": "REFUSED_SCOPE_MISMATCH"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "e895330108c8ec1c631f4acaee63f7979abe6610ed9641f26828ebad3df26b30",
+        "differences": 0,
+        "fields": 13,
+        "label": "L1 fault incomplete contract",
+        "state": "REFUSED_INCOMPLETE"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "488deb5c607aa510bc317ef66d8b330cee3e425d20c33abb69e061e02754d43c",
+        "differences": 0,
+        "fields": 13,
+        "label": "L1 fault orphan evidence",
+        "state": "REFUSED_INCOMPLETE"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "1a09611fea9fe5ab32218bc0bd7d56fb272ed086f5e65984f816b9be713cf821",
+        "differences": 0,
+        "fields": 13,
+        "label": "L1 fault count proxy with saving claim",
+        "state": "REFUSED_INCOMPLETE"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "d92875f4692319b72de771dd8b34a989797dc9f113383c0d223dd6dc44cb9d8f",
+        "differences": 0,
+        "fields": 13,
+        "label": "L1 fault model conflict",
+        "state": "MODEL_CONFLICT"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "4d8340538547187b988d665f4e62a3b18b5af1b3134b68faaa68eb4c6bc623c8",
+        "differences": 0,
+        "fields": 13,
+        "label": "L1 fault missing evidence",
+        "state": "MISSING_EVIDENCE"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "7361c4dcb960366e0cea023f76181d32cbb5b65bb23f033d1eb4ccc5997175db",
+        "differences": 0,
+        "fields": 13,
+        "label": "L1 fault missing transport assumption",
+        "state": "REFUSED_MISSING_ASSUMPTION"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "4558aee920b5b5faee1d4ca597e9e20d607f9bc6de2ebe7fe7515ee034b6016f",
+        "differences": 0,
+        "fields": 13,
+        "label": "L1 fault missing alpha control",
+        "state": "REFUSED_MISSING_ASSUMPTION"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "5836a92f5c2e2309003b89d777b578a8fa136f422fce75908e99dbdd389c8cde",
+        "differences": 0,
+        "fields": 13,
+        "label": "L1 calibration-controlled",
+        "state": "IMPLEMENTATION_CHECK"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "43a06f58dab19d580240dc0847f211f25368ba34cf5de87dc310e4f5183ff1b9",
+        "differences": 0,
+        "fields": 21,
+        "label": "L3 internal certificate",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "01f78ce13b69a9c14387afdf5a08c8b66a6c5c62da21e672c1a1f79eb6f79d3a",
+        "differences": 0,
+        "fields": 23,
+        "label": "L3 target certificate",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "84544bc1656fbafda3c2424a58f691e8d95f9b2af54bd707ecc1a1c7b890ee27",
+        "differences": 0,
+        "fields": 25,
+        "label": "L3 statistical certificate",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "43a06f58dab19d580240dc0847f211f25368ba34cf5de87dc310e4f5183ff1b9",
+        "differences": 0,
+        "fields": 21,
+        "label": "L3 research-only label",
+        "state": "CERTIFIED"
+      },
+      {
+        "case_id": "cp102_18-24_Black_gap",
+        "contract_digest": "d92875f4692319b72de771dd8b34a989797dc9f113383c0d223dd6dc44cb9d8f",
+        "differences": 0,
+        "fields": 13,
+        "label": "L3 refusal invalidates output",
+        "state": "MODEL_CONFLICT"
+      },
+      {
+        "case_id": "example_25-29_Black_old",
+        "contract_digest": "b95ffcd9059c6a6dd1fb525f3dd0e8d6f5ef30bf38cf85996d47c2182f3e93d3",
+        "differences": 0,
+        "fields": 21,
+        "label": "CLI example contract",
+        "state": "REJECTED"
+      }
+    ],
+    "state_distribution": {
+      "CERTIFIED": 16,
+      "IMPLEMENTATION_CHECK": 1,
+      "MISSING_EVIDENCE": 1,
+      "MODEL_CONFLICT": 2,
+      "REFUSED_INCOMPLETE": 3,
+      "REFUSED_MISSING_ASSUMPTION": 2,
+      "REFUSED_SCOPE_MISMATCH": 2,
+      "REFUSED_TARGET_MISMATCH": 1,
+      "REJECTED": 8,
+      "UNRESOLVED": 1
+    }
+  }
+}

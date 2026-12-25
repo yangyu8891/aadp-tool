@@ -1,0 +1,95 @@
+{
+  "case_id": "example_25-29_Black_old",
+  "profile_version": "0.1",
+  "task": {
+    "id": "old_rule_total_change",
+    "declared_target": "old_rule_total_change",
+    "direction": "absolute_bound",
+    "tol": "0.01",
+    "unit": "relative_total_change",
+    "threshold_inclusive": true,
+    "research_only": true
+  },
+  "target_frame": {
+    "scope": "2020 PES adult age x race group",
+    "population_domain": "PES household population, adult group",
+    "units": "share",
+    "as_of": "2020-04-01",
+    "vintage": "2022-09",
+    "rounding_convention": "assumed_nearest",
+    "weights_known": true
+  },
+  "observations": {
+    "p": {
+      "value": "0.89",
+      "precision": "0.005"
+    },
+    "d": {
+      "value": "0.93",
+      "precision": "0.005"
+    },
+    "a": {
+      "value": "1.027",
+      "precision": "0.0005"
+    },
+    "b": {
+      "value": "0.976",
+      "precision": "0.0005"
+    }
+  },
+  "constraints": {
+    "ratio_rectangle": true,
+    "factor_halfplanes": true,
+    "total_preserving_two_group": true,
+    "declared": []
+  },
+  "evidence_chain": {
+    "p": {
+      "source": "CP102 official table",
+      "mechanism": "survey ratio",
+      "used_in_fit": false
+    },
+    "d": {
+      "source": "CP102 official table",
+      "mechanism": "survey ratio",
+      "used_in_fit": true
+    },
+    "a": {
+      "source": "CP102 official table",
+      "mechanism": "published calibration factor",
+      "used_in_fit": true
+    },
+    "b": {
+      "source": "CP102 official table",
+      "mechanism": "published calibration factor",
+      "used_in_fit": true
+    }
+  },
+  "assumptions": [],
+  "requested_level": "CERTIFIED_INTERNAL",
+  "cost_ledger": {
+    "level": "COUNT_PROXY",
+    "claims_economic_saving": false,
+    "preparation": "not measured",
+    "per_query": "not measured",
+    "interpretation": "not measured",
+    "elapsed": "not measured",
+    "person_hours": "not measured"
+  },
+  "inputs_digest": "38f1179bf784bb38",
+  "objective": {
+    "numer": [
+      "0",
+      "-1",
+      "1"
+    ],
+    "denom": [
+      "1",
+      "0",
+      "-1"
+    ],
+    "abs": false,
+    "floor_zero": true,
+    "calibration_controlled": false
+  }
+}

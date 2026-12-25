@@ -1,0 +1,1112 @@
+[
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "43a06f58dab19d580240dc0847f211f25368ba34cf5de87dc310e4f5183ff1b9",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "7585dc45a45abc5b",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "197/158800",
+        "lo": "3/3970"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 18-24 Black gap"
+  },
+  {
+    "case_id": "cp102_18-24_Black_old",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_18-24_Black_old",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "1ce8350e4a5cdc48d3d8ea98ed480a4a0a9f0f1ddf1cfdc294f369a1041637cb",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "7585dc45a45abc5b",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "197/79803",
+        "lo": "3/1997"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 18-24 Black old"
+  },
+  {
+    "case_id": "cp102_18-24_Non-Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_18-24_Non-Black_gap",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "ab561497194a4f9c9a46988af705e48f90c5e6eb022056932447efb826735f3e",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "0af1b717eca5815a",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "5800/806139",
+        "lo": "5643/829043"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 18-24 Non-Black gap"
+  },
+  {
+    "case_id": "cp102_18-24_Non-Black_old",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_18-24_Non-Black_old",
+      "certificate_level": null,
+      "contract_digest": "c082269934514e55fc82956b1878b8c799be1984c668180963ca6d91d9d48302",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "0af1b717eca5815a",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "29/1971",
+        "lo": "5643/405400"
+      },
+      "state": "REJECTED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 18-24 Non-Black old"
+  },
+  {
+    "case_id": "cp102_25-29_Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_25-29_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "ecddff939544f3b7fbca88bf676e76c3c61d30a3d1840cccc0dbf43a7fecf735",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "38f1179bf784bb38",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "2057/159057",
+        "lo": "2491/200000"
+      },
+      "state": "REJECTED",
+      "tolerance": "1/100",
+      "vertices": 5
+    },
+    "label": "L2 25-29 Black gap"
+  },
+  {
+    "case_id": "cp102_25-29_Black_old",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_25-29_Black_old",
+      "certificate_level": null,
+      "contract_digest": "4b3e77b852577eaeeed1101c679d08b42255986c611216cf897019c7f936e7b5",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "38f1179bf784bb38",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "2057/82200",
+        "lo": "47/1953"
+      },
+      "state": "REJECTED",
+      "tolerance": "1/100",
+      "vertices": 5
+    },
+    "label": "L2 25-29 Black old"
+  },
+  {
+    "case_id": "cp102_25-29_Non-Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_25-29_Non-Black_gap",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "6b52fdc394ce27a1ed99a9bfa1f07865b1174473e57f52354b964cf00d436335",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "5029fad88870d088",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "19/4000",
+        "lo": "17/4000"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 6
+    },
+    "label": "L2 25-29 Non-Black gap"
+  },
+  {
+    "case_id": "cp102_25-29_Non-Black_old",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_25-29_Non-Black_old",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "56bc3a4009bfabe6f0f143f7c1e4c2994e8e68b2a861f2a513daf21009d65208",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "5029fad88870d088",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "19/1981",
+        "lo": "17/1983"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 6
+    },
+    "label": "L2 25-29 Non-Black old"
+  },
+  {
+    "case_id": "cp102_30-49_Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_30-49_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "530d2b4e34eb4a928b0392ce41398545c1f43776eab6181c504dda615cf8ea53",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "82009416f43d7db2",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "3219/160699",
+        "lo": "2920/148379"
+      },
+      "state": "REJECTED",
+      "tolerance": "1/100",
+      "vertices": 5
+    },
+    "label": "L2 30-49 Black gap"
+  },
+  {
+    "case_id": "cp102_30-49_Black_old",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_30-49_Black_old",
+      "certificate_level": null,
+      "contract_digest": "bce7d7c98200155281604cbd18f20aaa5eb7f8a25752ed544b3328475037a724",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "82009416f43d7db2",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "3219/83480",
+        "lo": "73/1927"
+      },
+      "state": "REJECTED",
+      "tolerance": "1/100",
+      "vertices": 5
+    },
+    "label": "L2 30-49 Black old"
+  },
+  {
+    "case_id": "cp102_30-49_Non-Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_30-49_Non-Black_gap",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "0e6fc593889b499c4532b09094c1df615884df4970a9c4aa896fec04ff0d254e",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "1764488440f47ac0",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "603/161603",
+        "lo": "2600/796787"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 30-49 Non-Black gap"
+  },
+  {
+    "case_id": "cp102_30-49_Non-Black_old",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_30-49_Non-Black_old",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "484b0eb79f2101fba92ec6d0d71e48098fe1b2e39c12f796788fb74eb185ecdf",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "1764488440f47ac0",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "603/80600",
+        "lo": "13/1987"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 30-49 Non-Black old"
+  },
+  {
+    "case_id": "cp102_50-64_Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_50-64_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "7e1010a722208c4106e546024bdc462faa5caff0686232122265c1fbd0140639",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "93721ce297213749",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "13193/734000",
+        "lo": "13/734"
+      },
+      "state": "REJECTED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 50-64 Black gap"
+  },
+  {
+    "case_id": "cp102_50-64_Black_old",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_50-64_Black_old",
+      "certificate_level": null,
+      "contract_digest": "3d6b94c671de4ef9833d9ce45fa0812d085de01cd8f8e286859fb008580b6408",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "93721ce297213749",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "13193/386807",
+        "lo": "13/387"
+      },
+      "state": "REJECTED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 50-64 Black old"
+  },
+  {
+    "case_id": "cp102_50-64_Non-Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_50-64_Non-Black_gap",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "786a54b05f77d69f2386af956ef1492a493452945f043d590cf731eb409663ab",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "ac2ee6df0e01d0c3",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "4011/782000",
+        "lo": "19/3910"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 50-64 Non-Black gap"
+  },
+  {
+    "case_id": "cp102_50-64_Non-Black_old",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_50-64_Non-Black_old",
+      "certificate_level": null,
+      "contract_digest": "8fb4b1de177234562c6f1554a944fadef2afbcbb736fdc223775fd4d5c8be5a9",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "ac2ee6df0e01d0c3",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "4011/395989",
+        "lo": "19/1981"
+      },
+      "state": "UNRESOLVED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 50-64 Non-Black old"
+  },
+  {
+    "case_id": "cp102_65+_Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_65+_Black_gap",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "ab06ecec0e1ac33de86c580d6c7266b221af225b7a85170ba105c2e5cf902929",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "83a62cddab7d1368",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "1800/678931",
+        "lo": "141/62341"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 65+ Black gap"
+  },
+  {
+    "case_id": "cp102_65+_Black_old",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_65+_Black_old",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "5d688e0b6b9d0f89e320b1cce75b6c43f93f11abd5031964b37fe504a51e2d6a",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "83a62cddab7d1368",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "9/1991",
+        "lo": "1551/402200"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 65+ Black old"
+  },
+  {
+    "case_id": "cp102_65+_Non-Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_65+_Non-Black_gap",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "78bf86c51beca8fea3b9bd39c95313013a2b64a2719697715227be0666d7730a",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "0b93dbfe6852ae19",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "1/734",
+        "lo": "167/146800"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 65+ Non-Black gap"
+  },
+  {
+    "case_id": "cp102_65+_Non-Black_old",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_65+_Non-Black_old",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "8502411949b077f17c8dd0e4d640051e0c54806a5d93d462702a40b4ce1dcb7c",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "0b93dbfe6852ae19",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "1/399",
+        "lo": "167/79833"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L2 65+ Non-Black old"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "2e34e79c3ac4163f0699a9fd2dea9f1053a37744ecb855d90d2ed8703ef79f9c",
+      "detail": "declared target != task id",
+      "inputs_digest": "7585dc45a45abc5b",
+      "output_valid": false,
+      "profile_version": "0.1",
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": false,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "REFUSED_TARGET_MISMATCH"
+    },
+    "label": "L1 fault target mismatch"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "45d074f3a1c6fa744c94abb2975c0275a4baf43ebc0037d05b30c6221b042150",
+      "detail": "target weights not declared known",
+      "inputs_digest": "7585dc45a45abc5b",
+      "output_valid": false,
+      "profile_version": "0.1",
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": false,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "REFUSED_SCOPE_MISMATCH"
+    },
+    "label": "L1 fault scope mismatch"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "1eb9a1cb96f3efd7dca10ebe25bc603894bb2cb2e79f00f80595601d22c30844",
+      "detail": "incomplete target frame",
+      "inputs_digest": "7585dc45a45abc5b",
+      "output_valid": false,
+      "profile_version": "0.1",
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": false,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "REFUSED_SCOPE_MISMATCH"
+    },
+    "label": "L1 fault incomplete frame"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "e895330108c8ec1c631f4acaee63f7979abe6610ed9641f26828ebad3df26b30",
+      "detail": "missing cost_ledger",
+      "inputs_digest": "7585dc45a45abc5b",
+      "output_valid": false,
+      "profile_version": "0.1",
+      "run_manifest": {
+        "cost_level": null,
+        "economic_saving_claimed": false,
+        "output_valid": false,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "REFUSED_INCOMPLETE"
+    },
+    "label": "L1 fault incomplete contract"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "488deb5c607aa510bc317ef66d8b330cee3e425d20c33abb69e061e02754d43c",
+      "detail": "orphan evidence entry z",
+      "inputs_digest": "7585dc45a45abc5b",
+      "output_valid": false,
+      "profile_version": "0.1",
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": false,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "REFUSED_INCOMPLETE"
+    },
+    "label": "L1 fault orphan evidence"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "1a09611fea9fe5ab32218bc0bd7d56fb272ed086f5e65984f816b9be713cf821",
+      "detail": "COUNT_PROXY cannot claim economic saving",
+      "inputs_digest": "7585dc45a45abc5b",
+      "output_valid": false,
+      "profile_version": "0.1",
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": true,
+        "output_valid": false,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "REFUSED_INCOMPLETE"
+    },
+    "label": "L1 fault count proxy with saving claim"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "d92875f4692319b72de771dd8b34a989797dc9f113383c0d223dd6dc44cb9d8f",
+      "detail": "empty feasible set",
+      "inputs_digest": "7585dc45a45abc5b",
+      "output_valid": false,
+      "profile_version": "0.1",
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": false,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "MODEL_CONFLICT"
+    },
+    "label": "L1 fault model conflict"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "4d8340538547187b988d665f4e62a3b18b5af1b3134b68faaa68eb4c6bc623c8",
+      "detail": "declared required field b",
+      "inputs_digest": "7585dc45a45abc5b",
+      "output_valid": false,
+      "profile_version": "0.1",
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": false,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "MISSING_EVIDENCE"
+    },
+    "label": "L1 fault missing evidence"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "7361c4dcb960366e0cea023f76181d32cbb5b65bb23f033d1eb4ccc5997175db",
+      "detail": "transport_conditional_stability",
+      "inputs_digest": "7585dc45a45abc5b",
+      "output_valid": false,
+      "profile_version": "0.1",
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": false,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "REFUSED_MISSING_ASSUMPTION"
+    },
+    "label": "L1 fault missing transport assumption"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "4558aee920b5b5faee1d4ca597e9e20d607f9bc6de2ebe7fe7515ee034b6016f",
+      "detail": "independent_iid_calibration",
+      "inputs_digest": "7585dc45a45abc5b",
+      "output_valid": false,
+      "profile_version": "0.1",
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": false,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "REFUSED_MISSING_ASSUMPTION"
+    },
+    "label": "L1 fault missing alpha control"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "5836a92f5c2e2309003b89d777b578a8fa136f422fce75908e99dbdd389c8cde",
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "7585dc45a45abc5b",
+      "profile_version": "0.1",
+      "reason": "quantity determined by an imposed calibration constraint",
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "IMPLEMENTATION_CHECK"
+    },
+    "label": "L1 calibration-controlled"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "43a06f58dab19d580240dc0847f211f25368ba34cf5de87dc310e4f5183ff1b9",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "7585dc45a45abc5b",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "197/158800",
+        "lo": "3/3970"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L3 internal certificate"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "assumptions_declared": [
+        "transport_conditional_stability",
+        "support_upper_verified"
+      ],
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": "CERTIFIED_TARGET",
+      "contract_digest": "01f78ce13b69a9c14387afdf5a08c8b66a6c5c62da21e672c1a1f79eb6f79d3a",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "7585dc45a45abc5b",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "197/158800",
+        "lo": "3/3970"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L3 target certificate"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "assumptions_declared": [
+        "transport_conditional_stability",
+        "independent_iid_calibration",
+        "prespecified_candidate_menu",
+        "alpha_control"
+      ],
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": "CERTIFIED_STATISTICAL",
+      "contract_digest": "84544bc1656fbafda3c2424a58f691e8d95f9b2af54bd707ecc1a1c7b890ee27",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "7585dc45a45abc5b",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "197/158800",
+        "lo": "3/3970"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L3 statistical certificate"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": "CERTIFIED_INTERNAL",
+      "contract_digest": "43a06f58dab19d580240dc0847f211f25368ba34cf5de87dc310e4f5183ff1b9",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "7585dc45a45abc5b",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "197/158800",
+        "lo": "3/3970"
+      },
+      "state": "CERTIFIED",
+      "tolerance": "1/100",
+      "vertices": 4
+    },
+    "label": "L3 research-only label"
+  },
+  {
+    "case_id": "cp102_18-24_Black_gap",
+    "decision": {
+      "case_id": "cp102_18-24_Black_gap",
+      "certificate_level": null,
+      "contract_digest": "d92875f4692319b72de771dd8b34a989797dc9f113383c0d223dd6dc44cb9d8f",
+      "detail": "empty feasible set",
+      "inputs_digest": "7585dc45a45abc5b",
+      "output_valid": false,
+      "profile_version": "0.1",
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": false,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "state": "MODEL_CONFLICT"
+    },
+    "label": "L3 refusal invalidates output"
+  },
+  {
+    "case_id": "example_25-29_Black_old",
+    "decision": {
+      "assumptions_declared": [],
+      "case_id": "example_25-29_Black_old",
+      "certificate_level": null,
+      "contract_digest": "b95ffcd9059c6a6dd1fb525f3dd0e8d6f5ef30bf38cf85996d47c2182f3e93d3",
+      "failure_modes": [
+        "assumption change",
+        "vintage/benchmark change",
+        "target weight change"
+      ],
+      "independent_certification": "NOT_EVALUATED",
+      "inputs_digest": "38f1179bf784bb38",
+      "minimal_sufficient_bound": "sharp upper over declared feasible set",
+      "profile_version": "0.1",
+      "research_only": true,
+      "run_manifest": {
+        "cost_level": "COUNT_PROXY",
+        "economic_saving_claimed": false,
+        "output_valid": true,
+        "profile_version": "0.1",
+        "status": "COMPLETE"
+      },
+      "sharp_bounds": {
+        "hi": "2057/82200",
+        "lo": "47/1953"
+      },
+      "state": "REJECTED",
+      "tolerance": "1/100",
+      "vertices": 5
+    },
+    "label": "CLI example contract"
+  }
+]

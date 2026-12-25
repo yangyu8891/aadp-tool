@@ -1,0 +1,77 @@
+{
+  "module": "citation_anchors",
+  "date": "2026-12-25",
+  "kind": "PATH_AND_CITABILITY_JUDGEMENT / DOES_NOT_CHANGE_ANY_GATE / NO_CITATION_CLAIM",
+  "questions": {
+    "Q1": "如何发表正经期刊论文",
+    "Q2": "目前都是负结果，大家都不会引用吧"
+  },
+  "direct_answer": {
+    "Q1": "Scientific content already suffices for a narrow but legitimate positioning: negative-result research article (PLOS ONE / Royal Society Open Science), research software short paper (SoftwareX OSP), preregistration protocol (Registered Report Stage 1). Missing items are outside the manuscript: public repository, real author/ORCID, archival DOI, fixture redistribution rights, journal-template reordering.",
+    "Q2": "Half true, half perception bias. Citation disadvantage for positive results is real but discipline-heterogeneous; journal editors accept null results at the same rate as significant ones; publication bias mostly originates with authors not submitting. Registrered Reports and artefact-level citation are structural counters."
+  },
+  "empirical_evidence": [
+    {"id": "E1", "finding": "Positive results cited about 32% more on average; controlling confounders the advantage is significant only in Neuroscience & Behaviour, Molecular Biology & Genetics, Clinical Medicine, Plant & Animal Science; higher in applied than physical/social sciences; not a significant predictor of positive-result frequency across 20 disciplines", "source": "Scientometrics (2012), Positive results receive more citations, but only in some disciplines, DOI 10.1007/s11192-012-0757-y", "implication": "Citation disadvantage is real but heterogeneous; this work is methods/statistics/reproducibility, not the worst-affected clinical/biological fields"},
+    {"id": "E2", "finding": "Scientists EXPECT nonsignificant results to be submitted, read and cited less, but journal editors accept them at the same rate as significant results (Lee 2006; Okike 2008; Olson 2002; Timmer 2002)", "source": "Schiekiera et al. 2025, Advances in Methods and Practices in Psychological Science; APS summary", "implication": "The dominant barrier is author self-deterrence, not editorial rejection"},
+    {"id": "E3", "finding": "Unreported null findings bias meta-analyses and systematic reviews, waste others' time and resources and inform future study design; Fanelli 2011 found negative-result share fell below 15% of >4600 articles", "source": "Circulation True Negatives (PMC7571848); Dealing with the positive publication bias (PMC5696751); Fanelli 2011", "implication": "There is a structural citation demand from meta-analysis, systematic review and later method comparison, provided evidence is extractable"},
+    {"id": "E4", "finding": "Publication bias originates mostly with authors; rejection accounts for only about 6% of non-publication reasons", "source": "PMC5696751", "implication": "Writing up and submitting is the highest-return action"},
+    {"id": "E5", "finding": "Registered Reports: 44% positive among 71 RRs vs 96% positive among 152 standard-literature studies; RRs outperform non-preregistration on novelty, innovation and rigor; peer-reviewed RRs effective, unreviewed preregistration not equivalent", "source": "Scheel et al. 2021 AMPPS; Soderberg et al. 2021; 心理科学进展 2024 meta-research review", "implication": "RR is an institutional counter to result-direction bias; IPA means publication regardless of outcome"},
+    {"id": "E6", "finding": "FORCE11 software citation principles (Importance, Credit and attribution, Unique identification, Persistence, Accessibility, Specificity); CITATION.cff + Zenodo concept/versioned DOI + GitHub sidebar + Zotero import", "source": "Smith, Katz, Niemeyer & FORCE11 2016 PeerJ Comput Sci e86; CFF 1.2.0 specification; Druskat 2025 practical software citation", "implication": "Artefacts can be cited independently of the direction of the result"}
+  ],
+  "two_gates": {
+    "publication": {"decider": "editors and referees", "dependency": "D-5 but highly steerable via channel choice and criteria alignment", "controllability": "HIGH", "state": "narrow positioning scientifically sufficient; L0 templates complete; L1 author actions pending"},
+    "recognition": {"decider": "other researchers, systematic reviewers, maintainers", "dependency": "D-5 pure third-party behaviour", "controllability": "NOT_CONTROLLABLE_ONLY_INCREASE_DEPENDABILITY", "state": "6-month public history and demonstrated research impact NOT_MET; no external user"}
+  },
+  "anchors": [
+    {"id": "P-A", "name": "Negative-result evidence", "content": "Sections 1-6, Tables 1-3, Sections 10-11: COND improves observed loss over AGG by only 0.0057%, direct LOSS baseline lower by 0.56%, fixed local also beats COND, admission 0/5", "likely_citers": ["meta-analyses", "systematic reviews", "later method comparisons", "citations warning against a dead end"], "outlet": "PLOS ONE / Royal Society Open Science Research Article", "citability": "CONTENT_READY_BLOCKED_ON_L1", "blockers": ["public repository (D7)", "fixture redistribution rights (D8)", "journal template reordering", "unrestricted minimal dataset statement"], "dependencies": ["D-2", "D-4", "D-5"]},
+    {"id": "P-B", "name": "Executable artefact", "content": "aadp_tool decision contract, refusal semantics, CLI commands, 37/687/0 mutual recognition, 31-file SHA manifest", "likely_citers": ["researchers reusing refusal semantics or decision contracts", "software meta-paper readers"], "outlet": "SoftwareX OSP (<=4000 words); JOSS/JORS after >=6 months public history", "citability": "METADATA_TEMPLATES_PRESENT_BUT_PLACEHOLDERS", "blockers": ["real author names and ORCID (V6)", "public repository (V1)", "Zenodo concept and versioned DOI (V5)", "public issue/clone access"], "dependencies": ["D-2", "D-4", "D-5"]},
+    {"id": "P-C", "name": "Preregistration protocol", "content": "Section 8 primary endpoint, prohibited surrogate endpoints, Section 5 disposition rules, re-review triggers", "likely_citers": ["registered-report readers", "reproducibility and meta-research"], "outlet": "Registered Report Stage 1", "citability": "PROTOCOL_READY", "blockers": ["D9 decision", "Stage 2 delivery time limit vs G7/G8 evidence blockage"], "dependencies": ["D-3", "D-4", "D-5"]},
+    {"id": "P-D", "name": "Structured findings", "content": "T-A/T-B condition taxonomy (C3 solvable by public systems; C1/C2/C4/C5 require owner/operator), 12 atomic claims and five dependency types", "likely_citers": ["evidence-admission, preregistration and reproducibility methodologists"], "outlet": "fold into P-A or as a methodological note", "citability": "QUERYABLE_BUT_NOT_YET_EXTERNALLY_CITED", "blockers": ["external uptake (D-5)"], "dependencies": ["D-5"]}
+  ],
+  "force11_principles": [
+    {"principle": "Importance", "requirement": "software cited like papers, in the reference list", "state": "ALIGNED", "detail": "CITATION.cff message present; no preferred-citation so the primary principle is not violated", "gap_type": "none"},
+    {"principle": "Credit and attribution", "requirement": "identifiable authors and contributors", "state": "PENDING", "detail": "placeholder 'AADP Tool contributors'", "gap_type": "D-2/D-3 real name, ORCID, contact (V6)"},
+    {"principle": "Unique identification", "requirement": "unique persistent identifier", "state": "PENDING", "detail": "PENDING_PUBLIC_REPOSITORY / PENDING_MANUSCRIPT_DOI", "gap_type": "D-4/D-5 public repository + Zenodo concept/versioned DOI (V1/V5)"},
+    {"principle": "Persistence", "requirement": "archived snapshot retrievable over time", "state": "PARTIAL", "detail": "local MANIFEST.json 31-file SHA-256 plus archived per-version manifests; no public archive", "gap_type": "D-4 public archival"},
+    {"principle": "Accessibility", "requirement": "citation gives access to software and metadata", "state": "PARTIAL", "detail": "package runs offline and passed portability test; no public clone/issue entry point", "gap_type": "D-5 public repository"},
+    {"principle": "Specificity", "requirement": "citation identifies the exact version used", "state": "ALIGNED", "detail": "versioned 0.1.0 to 0.5.0, date-released and version fields present", "gap_type": "versioned DOI pending V5"}
+  ],
+  "extractable_evidence": [
+    {"field": "main comparison and effect size", "value_or_basis": "COND over AGG improves observed loss by 0.0057%; direct LOSS baseline lower by 0.56%; fixed local also beats COND", "why_citable": "directly codable in method-comparison meta-analysis"},
+    {"field": "panel and task scale", "value_or_basis": "209 weeks, 4 predictors, 44 tasks, 4 strata; 10 groups NOT independent replicates", "why_citable": "needed for heterogeneity and sample-size coding"},
+    {"field": "sharp-bound interpretation", "value_or_basis": "tightest bound on the declared feasible set; NOT a confidence interval and not population truth", "why_citable": "prevents misreading by later citations; a credibility condition"},
+    {"field": "admission verdict", "value_or_basis": "five conditions 0/5, stage3=NOT_STARTED, Section 5 disposition", "why_citable": "direct citation for preregistration and evidence-admission methodology"},
+    {"field": "condition taxonomy", "value_or_basis": "T-A(C3) solvable by public systems; T-B(C1/C2/C4/C5) requires owner/operator", "why_citable": "portable structural conclusion"},
+    {"field": "reproduction anchors", "value_or_basis": "37 contracts / 687 fields / 0 discrepancies; 29/29 toolkit suite; 31-file SHA manifest", "why_citable": "verification basis for reproducibility research"}
+  ],
+  "registered_reports": {
+    "fit": "Section 8 is a ready Stage 1 protocol; PROSPECTIVE Section 2 and CP102 Section 8 convergence discipline are compatible",
+    "risks": ["IPA usually requires Stage 2 results within an agreed window (commonly about one year) while G7/G8 are evidence-blocked and C1/C2/C4/C5 need institutional action", "Section 8 STATUS: NOT_EXECUTED; historical replay, field counts, script seconds or unmatured CP088 must not serve as Stage 2 results"],
+    "decision": "D9 pending"
+  },
+  "submission_packages": {
+    "A": {"content": "Sections 1-6 + Tables 1-3 + Sections 10/11 disclosure and taxonomy", "outlet": "PLOS ONE / RSOS Research Article", "remaining": "public repository, rights confirmation (D8), unrestricted minimal dataset statement, template reordering"},
+    "B": {"content": "Section 7 + aadp_tool + CODE_METADATA C1-C8", "outlet": "SoftwareX OSP", "remaining": "Licence.txt, GitHub repo, OSP five mandatory sections, illustrative example, real author metadata"},
+    "C": {"content": "Section 8", "outlet": "Registered Report Stage 1", "remaining": "D9 decision and Stage 2 time-limit feasibility"}
+  },
+  "recognition_timeline": [
+    "0.5.0 citation anchors + cite command (this round, F-type)",
+    "D7 public repository + first tag (ADOPTION_CLOCK T0 = 2026-12-25)",
+    "D8 real names/ORCID + fixture redistribution rights confirmation",
+    "Zenodo concept DOI + versioned DOI, backfill CITATION.cff / codemeta.json",
+    ">=6 months public iteration (V2/V3), earliest 2027-06-25",
+    "at least one external user applying the tool in their own research (JOSS demonstrated research impact)",
+    "meta-analysis / systematic review / later method comparison citing extractable evidence"
+  ],
+  "prohibited": [
+    "packaging negative results as positive, threshold tuning, reusing CP088, replay/field counts/script seconds/10-of-10 as evidence",
+    "title inflation to infrastructure methodology, alignment matrix as originality, mutual recognition as independent certification",
+    "self-citation stacking, reciprocal citation arrangements, purchased citations, promises of guaranteed recognition",
+    "ticking 'data fully available' before repository, rights and authorship are settled; paper.md skeleton as a submittable manuscript",
+    "preferred-citation redirecting all software credit to a paper (CFF guide warns this violates Importance)",
+    "rewriting Section 5 disposition or RR time limits to publish first"
+  ],
+  "consistency": {"aligned": ["12 MUST-NOT", "PROSPECTIVE Section 2/5", "CP102 Section 8", "v0.18 Section 88/95", "MAPPING Section 4", "Section 11.6 screening self-assessment", "ADOPTION_CLOCK", "publication_readiness gate"], "tension": "New anchors and cite capability vs CP102 Section 8 stop-expanding: classified under MAPPING Section 4 as publication prerequisite completion and disclosure; no new mathematics, cases or spec version", "conflict": "Any guaranteed-citation or guaranteed-recognition claim conflicts with D-5; writing extractable evidence as 'already cited' conflicts with P-D state"},
+  "invariants_unchanged": ["L4.claimed=false", "uncovered_clauses", "archived conformance_report.json", "archived package bytes", "v9.54 SHA 7c423b50...abb6", "sections 1-5", "tables 1-3", "D1-D9 states", "stage3=NOT_STARTED", "strict five-condition verdict 0/5"],
+  "author_actions": ["D7 public repository and first public release", "D8 fixture redistribution rights plus real authorship/ORCID", "D9 Registered Report Stage 1", "D12 split packages A/B/C (recommend A first)"]
+}

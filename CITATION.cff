@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "基础设施方法论工具 / AADP Tool"
+abstract: >-
+  An offline, dependency-free tool implementing the aggregation-audit decision
+  contract, its refusal machinery, the five-condition admission gate, alpha
+  control computation over existing bounds, escalation policy, a three-layer
+  cost-ledger interface, claim-discipline checks, a systematic
+  evidence-search register with condition-type reachability, gap-closure
+  analysability, and a citation-anchor register for recognition readiness.
+version: 0.5.0
+license: MIT
+date-released: 2026-12-25
+repository-code: "PENDING_PUBLIC_REPOSITORY"
+keywords:
+  - decision audit
+  - refusal semantics
+  - preregistration
+  - evidence admission
+  - reproducibility
+authors:
+  - family-names: "杨"
+    given-names: "宇"
+    affiliation: "太平养老保险股份有限公司"
+    email: "yangyu8819@outlook.com"
+    orcid: "https://orcid.org/0009-0000-1360-9120"

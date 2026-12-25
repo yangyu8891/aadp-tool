@@ -1,0 +1,42 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "aadp-tool",
+  "version": "0.5.0",
+  "description": "Offline decision, refusal, admission, evidence-register, gap-closure and citation-anchor tool for aggregation-audit contracts.",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "programmingLanguage": [
+    "Python"
+  ],
+  "runtimePlatform": "Python >= 3.9",
+  "operatingSystem": [
+    "Windows",
+    "Linux",
+    "macOS"
+  ],
+  "softwareRequirements": [],
+  "codeRepository": "PENDING_PUBLIC_REPOSITORY",
+  "dateCreated": "2026-12-25",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "宇",
+      "familyName": "杨",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "太平养老保险股份有限公司"
+      },
+      "@id": "https://orcid.org/0009-0000-1360-9120",
+      "email": "yangyu8819@outlook.com"
+    }
+  ],
+  "keywords": [
+    "decision audit",
+    "refusal semantics",
+    "preregistration",
+    "evidence admission",
+    "reproducibility"
+  ],
+  "developmentStatus": "active-but-public-history-not-yet-established",
+  "referencePublication": "PENDING_MANUSCRIPT_DOI"
+}

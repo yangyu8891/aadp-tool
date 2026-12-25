@@ -1,0 +1,105 @@
+{
+  "purpose": "RQ0 / P0 数据源准入审查的机器可读判定记录（审阅用，非阶段 3 执行报告）",
+  "date": "2026-12-25",
+  "source_rule": "PROSPECTIVE.md §2 五准入条件 + §5 判决规则；CP102 §8；MAPPING §3/§4；v0.18 §88/§91/§95",
+  "scope_boundary": "仅审查现有 5 个引用档案中已核验/已尝试的公共数据场景；不是穷尽性全网搜寻，不构成'不存在满足五条件的公共系统'的证明。CP102 §8 第127行本身把该搜寻列为下一步。",
+  "verdict_policy": "仅对档案中有可核验证据的项目打勾；无证据即 NOT_SATISFIED，不以内部一致性代替外部参照。",
+  "conditions": [
+    {
+      "id": "C1",
+      "requirement": "预先独立标定的任务：不同统计来源未共同用于拟合/校准",
+      "verdict": "NOT_SATISFIED",
+      "gap": "CP102 §123 无真值/风险控制/独立实验；CP094 §59 同一提供者且无独立机构验证；CP101 §95 真正独立事件测量系统未验证；v0.18 §95 No matched intervention",
+      "evidence": ["CP102 §123", "CP094 §59", "CP101 §95", "v0.18 §95"]
+    },
+    {
+      "id": "C2",
+      "requirement": "目标相同且误差可量化（有可复核参照，而非仅内部一致性）",
+      "verdict": "NOT_SATISFIED",
+      "gap": "CP102 §117 两个标签不是独立时间外样本且无法估计错误率；CP102 §123 没有真值；v0.18 §88 owner-agreed operational target 与 standard check result 列为尚未满足前提",
+      "evidence": ["CP102 §117", "CP102 §123", "v0.18 §88"]
+    },
+    {
+      "id": "C3",
+      "requirement": "时间外数据：规则与阈值在观察结果之前冻结并留哈希",
+      "verdict": "NOT_SATISFIED",
+      "gap": "形式冻结不等于时间外：CP091_protocol §2 与 CP099_protocol §2 明确为 chronological historical replay / retrospective chronology；CP090 §30 后两年不是真正前瞻标签；CP092 §36 事后更强基准、不声称盲测；CP093 §18 非外部预注册。唯一真正前瞻 CP088 冻结于 2026-12-22，最早 2027-02-12 UTC 可重复，尚未到期",
+      "evidence": ["CP088_prospective_protocol.md", "CP095 §8", "CP091_protocol §2", "CP099_protocol §2", "CP090 §30", "CP092 §36", "CP093 §18"]
+    },
+    {
+      "id": "C4",
+      "requirement": "确切真实取证成本：人时分列、采购/查询费用、错判后果；禁止替代终点",
+      "verdict": "NOT_SATISFIED",
+      "gap": "CP102 §123 没有真实成本；CP098 §37 操作时间不是统一人时或实际发票；v0.18 §86 Actual field cost unmeasured；v0.18 §95 的 2429 人时属六项 RLA 档案实测劳动而非本框架 matched 实验成本，且同段 no prospective cost prediction；PROSPECTIVE §3 明列禁止替代终点",
+      "evidence": ["CP102 §123", "CP098 §37", "v0.18 §86", "v0.18 §95", "PROSPECTIVE §3"]
+    },
+    {
+      "id": "C5",
+      "requirement": "目标、损失与阈值由操作方/业主书面认可（MUST-04）",
+      "verdict": "NOT_SATISFIED",
+      "gap": "档案中无业主书面认可记录；v0.18 §88 把 owner-agreed operational target 列为尚未满足前提；CP102 §127 当前仍不满足用户的全面基础设施验收条件；README §48 五条件一个都未落实",
+      "evidence": ["v0.18 §88", "CP102 §127", "README §48", "PROSPECTIVE §2"]
+    }
+  ],
+  "candidates_reviewed": [
+    {"id": "CP088_2027-01_fund_months", "source": "CP088_prospective_protocol.md; CP095 §8", "failed_conditions": ["C3", "C4"], "note": "Prospective observation not yet made; 最早 2027-02-12 UTC；协议报告 actual HTTP bytes"},
+    {"id": "CP090_county_csv", "source": "CP090 §30", "failed_conditions": ["C1", "C3"], "note": "后两年不是新出现的真正前瞻标签"},
+    {"id": "CP092_CVE_categories", "source": "CP092 §36", "failed_conditions": ["C3"], "note": "事后更强基准，不声称盲测"},
+    {"id": "CP093_partition_m_grid", "source": "CP093 §30/§54; CP094 §13", "failed_conditions": ["C1", "C2", "C3"], "note": "24 候选高度相关非独立试验；无真实前瞻或误差预算统计推断"},
+    {"id": "CP094_financial_index", "source": "CP094 §59", "failed_conditions": ["C1", "C2", "C3", "C4"], "note": "同一提供者、回执哈希非数字签名、无独立机构验证"},
+    {"id": "CP098_ballot_comparison", "source": "CP098 §37", "failed_conditions": ["C4"], "note": "操作时间不是统一人时或实际发票"},
+    {"id": "CP099_four_csv", "source": "CP099_protocol §2; CP099 §91", "failed_conditions": ["C1", "C3", "C4"], "note": "retrospective chronology；独立可信源承诺与实测费用节省尚未验证"},
+    {"id": "CP101_event_measurement", "source": "CP101 §18/§95", "failed_conditions": ["C1", "C2", "C4"], "note": "淘汰同源对账/外部完备性作为新理论候选；无误差或金钱成本优势证据"},
+    {"id": "CP102_PES_tables", "source": "CP102 §117/§123/§125", "failed_conditions": ["C1", "C2", "C3", "C4"], "note": "无真值、无独立实验、无真实成本；10 组等权非独立"}
+  ],
+  "summary": {
+    "satisfied": 0,
+    "not_satisfied": 5,
+    "candidates_reviewed": 9,
+    "overall": "STAGE3_NOT_STARTED",
+    "rule": "PROSPECTIVE §2 任一不满足即整体不启动，而不是降低标准"
+  },
+  "decision_rule": {
+    "source": "PROSPECTIVE §5 判决规则",
+    "matched_row": "数据源不满足 §2",
+    "disposition": ["实验不启动", "把本草案连同负证据收敛为短文", "停止扩张框架"],
+    "consistent_with": ["CP102 §8 第125行：原创理论方向的扩张在此停止", "CP102 §8 第127行：收敛成一组可重复测试的狭义研究成果，不再无限增添案例或版本", "v0.16 撤回声明", "SPEC 附录 A / 12 条 MUST-NOT"]
+  },
+  "value_claim_fixed": "防止错误宣称 / 明确拒绝边界（不得写更快/更省/更准/已测增量效用/已可部署）",
+  "L4_result_does_not_change_verdict": true,
+  "L4_note": "第二独立实现与公共案例集互认属 MAPPING §3 第1项工程前置，不在 §2 五条件内，不得据以推断阶段 3 可启动或已具备增量效用证据",
+  "re_review_triggers": [
+    "CP088 前瞻检查到期并完成实际观察（≥2027-02-12 UTC 且 2027-01 N-MFP 归档已发布），届时需重新核对 C1/C2/C4/C5 而非自动视为满足 C3",
+    "出现档案外新公共系统且同时提供 C1–C5 五项可复核证据（含业主书面认可文件）",
+    "业主/操作方出具书面认可的目标、损失与阈值文件"
+  ],
+  "prohibitions": [
+    "降低任一条件标准",
+    "挪用 CP088 名义或把历史重放冒充前瞻",
+    "以字段访问数/脚本秒数/PDF 字节充当成本",
+    "把校准后 10/10 吻合当独立验证",
+    "把 10 个官方分组当独立重复或汇总全国总量",
+    "调阈值迁就结果",
+    "静默丢弃拒绝状态"
+  ],
+  "hashes_sha256": {
+    "admission_checklist.md": "b9025437e2a388860ce2b4b8fcacffbe219a6675154087b9a5caaf2e13a12ca7",
+    "results/crosscheck_report.json": "c3a3d064fa4b2b5dd3cf67d7bab4b75d1ff560e8779e304e9dea22b58c9102e0",
+    "aadp_independent.py": "1892cfc250ae4af3a47a8401e2b8d1ecb5590807c0dd1b0faef0e513fa72851a",
+    "crosscheck.py": "922935806e357ab6911609ace1fe14a6c2c6f77325040990d3acc9bec96fa66c",
+    "evidence_files": {
+      "01_aadp_profile/PROSPECTIVE.md": "b4edf56c09d7d87988a0e723891dfea9f310f58f347755100ee1185ad801a072",
+      "01_aadp_profile/MAPPING.md": "e37c29856ca996a2d0197f156108dba8e7a2d8cd6210a789b6f3ddd7e7e3339a",
+      "01_aadp_profile/README.md": "094845588947a951d55101644116e6155760d798a9740189a7a49d6bbe4b160d",
+      "01_aadp_profile/results/conformance_report.json": "dec792d9a5fd7e9a13463b45118c858c716e7c99f28ef830c5ee83ece139dea0",
+      "cp102/Aggregation_Audit_Research_Checkpoint_102.md": "1f4b10bd64801a9e26365d0e6ceeace5394485d3ed9b5618c5ac4acca84d2d94",
+      "parent_snapshot/Aggregation_Audit_Standard_v0_18.md": "ac75f18bae97ca0287e0ad6ca1d51d94e5c545bbc94540273ccab3788b9da7b5",
+      "parent_snapshot/CP088_prospective_protocol.md": "2ea25e2d76a699984eae180f97cc7bade0572264ab9a2ee6ab3c76640fd0fa03",
+      "parent_snapshot/Aggregation_Audit_Research_Checkpoint_091.md": "9f40bf94e42a701c9b2e656314f8a7ff01f500bb38162848d44aa19aeb569158",
+      "parent_snapshot/Aggregation_Audit_Research_Checkpoint_095.md": "317757b8ac70d6d5ad1bf722ef01e15713ead1fda17df08603e4079cbfeb08a9",
+      "parent_snapshot/Aggregation_Audit_Research_Checkpoint_098.md": "889a9b2bc1f3999b06257a086679612d2947bf367edc1cddaa867763b01707c5",
+      "parent_snapshot/Aggregation_Audit_Research_Checkpoint_099.md": "342ee468b7142e4c10f116734495146e208e44f617b97cef9c82cc3fac007f15",
+      "parent_snapshot/Aggregation_Audit_Research_Checkpoint_101.md": "818e09430f5cc3acb57279ce4489d081eb2473329b9aa5e0e69168011e6b754f"
+    }
+  }
+}

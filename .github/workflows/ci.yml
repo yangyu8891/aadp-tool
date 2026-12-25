@@ -1,0 +1,33 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Offline self-check (fixtures vs implementation)
+        run: python -m aadp_tool verify
+      - name: Every command smoke test
+        run: |
+          python -m aadp_tool decide aadp_tool/fixtures/example_contract.json
+          python -m aadp_tool admit --archived
+          python -m aadp_tool alpha --values 0.1,0.2,0.3,0.4,0.5 --method empirical_bernstein -m 3
+          python -m aadp_tool evidence
+          python -m aadp_tool cost
+          python -m aadp_tool lint "AADP v0.1, §7, [MUST-19]"
+          python -m aadp_tool status
+      - name: Toolkit suite and conformance crosscheck (when harnesses are present)
+        run: |
+          if [ -f test_toolkit.py ]; then python test_toolkit.py; fi
+          if [ -f crosscheck.py ]; then python crosscheck.py; fi
